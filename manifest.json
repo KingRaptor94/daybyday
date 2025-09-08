@@ -1,0 +1,20 @@
+{
+    "name": "Day by Day",
+    "short_name": "Day by Day",
+    "description": "Day by Day is your personal mindfulness companion, guiding you on a journey of self-discovery and growth. Track your daily well-being across seven key life areas with a simple, intuitive interface. Gain insights into your progress with clear visualizations and daily reflections, fostering a more mindful and fulfilling life.",
+    "icons": [
+        {
+            "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68b77c89e3ae804ef788b948/893d32579_logo.png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68b77c89e3ae804ef788b948/893d32579_logo.png",
+            "sizes": "512x512"
+        }
+    ],
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#000000",
+    "background_color": "#ffffff",
+    "scope": "/"
+}
